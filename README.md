@@ -1,4 +1,6 @@
-# 🎧 Headphone EQ: Free Equalizer & Bass Booster for Windows 11 / 10
+# 🎧 Headphone EQ: Free Bass Booster for PC & Equalizer for Windows 11 / 10
+
+🌐 **Website:** https://zain143a.github.io/windows-headphone-eq/
 
 **Make cheap headphones sound good.** Headphone EQ is a free, open-source, **system-wide equalizer for Windows**. If your headphones sound **thin, tinny, muddy or lack bass**, turn the **Bass**, **Mid**, **Clarity** and **Treble** knobs, or pick a ready-made profile. The EQ applies to **every app**: Spotify, YouTube, Netflix, games, Discord and the browser.
 
